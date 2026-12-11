@@ -1,0 +1,14 @@
+{
+  "version": "4.8.stable.hd2d.migration.6b1d9928d",
+  "patch_sha256": "579f2a4549f8df914b4aff1c45fccbbad506dda266da1c8f85005c51554beef3",
+  "files": {
+    "editor/godot.windows.editor.x86_64.hd2d.exe": "29ded1625da83af234a13d5b89479e59a15a336ee97c94b20354c263315c78af",
+    "editor/godot.windows.editor.x86_64.hd2d.console.exe": "4b10fccbe70a22b5d2202f4ecc557f34f487438549bc6b13cdd6c7c65a773183",
+    "templates/godot.windows.template_release.x86_64.hd2d.exe": "3dc23a90e26fe7b8a4ba9d65b39f108d4d0e87b29d291c518148533e7d8b98dd",
+    "editor/editor_data/export_templates/4.8.stable/windows_release_x86_64.exe": "3dc23a90e26fe7b8a4ba9d65b39f108d4d0e87b29d291c518148533e7d8b98dd",
+    "templates/godot.windows.template_release.x86_64.hd2d.console.exe": "a592d3e37bb1d64527d82e4721162df272eb54c454b7a2883f8445b80bcc0e8c",
+    "templates/godot.windows.template_debug.x86_64.hd2d.exe": "ff9253c1dc0cd559abda015bfa62c15fab17efc7c5ae2544367d3a6596dcdffc",
+    "editor/editor_data/export_templates/4.8.stable/windows_debug_x86_64.exe": "ff9253c1dc0cd559abda015bfa62c15fab17efc7c5ae2544367d3a6596dcdffc",
+    "templates/godot.windows.template_debug.x86_64.hd2d.console.exe": "53e159c412064eb3ca0eafa63caea15226f42111d9ee2999e073dec15639a7f0"
+  }
+}
