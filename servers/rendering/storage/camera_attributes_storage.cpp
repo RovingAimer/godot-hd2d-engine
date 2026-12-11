@@ -85,7 +85,7 @@ void RendererCameraAttributes::camera_attributes_set_dof_blur(RID p_camera_attri
 }
 
 // Each endpoint contains far enabled/distance/transition, near enabled/distance/
-// transition, native blur amount, weight. All distances are metres; negative
+// transition, native blur amount, weight. All distances are meters; negative
 // transition selects the stock physical response. Empty input restores stock DOF.
 void RendererCameraAttributes::camera_attributes_set_dof_responses(RID p_camera_attributes, const Vector<float> &p_responses) {
 	CameraAttributes *cam_attributes = camera_attributes_owner.get_or_null(p_camera_attributes);

@@ -720,7 +720,6 @@ void SceneShaderForwardClustered::init(const String p_defines) {
 			}
 		}
 
-
 		if (RendererCompositorRD::get_singleton()->is_xr_enabled()) {
 			shader.enable_group(SHADER_GROUP_MULTIVIEW);
 		}

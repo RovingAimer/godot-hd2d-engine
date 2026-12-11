@@ -6,6 +6,7 @@
 
 /.github/                                     @godotengine/buildsystem
 /*                                            @godotengine/buildsystem
+/hd2d/                                        @RovingAimer
 
 # Core
 

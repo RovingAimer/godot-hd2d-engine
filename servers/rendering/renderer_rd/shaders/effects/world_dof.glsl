@@ -11,7 +11,8 @@ layout(set = 0, binding = 1) uniform sampler2D source_metadata;
 layout(set = 0, binding = 2) uniform sampler2D scene_depth;
 layout(set = 0, binding = 3, std430) restrict readonly buffer DofResponses {
 	float values[];
-} dof_responses;
+}
+dof_responses;
 #endif
 layout(rgba16f, set = 1, binding = 0) uniform restrict image2D output_color;
 #ifdef HORIZONTAL
@@ -25,7 +26,8 @@ layout(push_constant, std430) uniform Params {
 	uint orthogonal;
 	float max_radius;
 	uint pad;
-} params;
+}
+params;
 
 #ifndef DIRECT_COMPOSITE
 float endpoint_blur_size(float depth, uint offset) {
@@ -50,7 +52,6 @@ float endpoint_blur_size(float depth, uint offset) {
 	}
 	return 0.0;
 }
-
 
 float radius_at_depth(float depth) {
 	float radius = 0.0;

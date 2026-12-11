@@ -10,7 +10,7 @@ Godot 将当前 Git HEAD 与该提交时间写入版本。要恢复已验安装�
 
 ```powershell
 $upstream = '6b1d9928daae3867beddb1110a99468b4b09cf34'
-$reviewed = (git rev-parse HEAD).Trim()
+$reviewed = '50aebda7a6865a28003463f34280d36b875b2ecc'
 git worktree add --detach $replay $upstream
 if ($LASTEXITCODE -ne 0) { throw '创建复现工作树失败' }
 $env:HD2D_REPLAY = $replay

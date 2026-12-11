@@ -695,7 +695,6 @@ void RenderForwardClustered::_render_list(RenderingDevice::DrawListID p_draw_lis
 	}
 }
 
-
 void RenderForwardClustered::_render_buffers_dof_exempt(const RenderDataRD *p_render_data) {
 	RenderList &list = render_list[RENDER_LIST_DOF_EXEMPT];
 	RenderList &world_list = render_list[RENDER_LIST_DOF_WORLD_LAYER];
